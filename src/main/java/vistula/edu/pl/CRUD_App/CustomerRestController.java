@@ -66,7 +66,7 @@ public class CustomerRestController {
     public CustomerStatistics getStatistics() {
         return new CustomerStatistics(
             repository.count(),
-            "73484"
+            "73176"
         );
     }
 
