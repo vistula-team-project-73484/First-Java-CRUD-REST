@@ -40,5 +40,5 @@ More ready-made requests are in `requests.http` (IntelliJ HTTP Client).
 See the `doc/` directory.
 
 ## Pull Requests
-- Partner's PR (statistics endpoint in this repo): LINK
-- My PR (statistics endpoint in partner's repo): LINK
+- Partner's PR (statistics endpoint in this repo): https://github.com/vistula-team-project-73484/First-Java-CRUD-REST/pull/1
+- My PR (statistics endpoint in partner's repo): https://github.com/vistula-team-project-73176/First-Java-CRUD-REST/pull/1
